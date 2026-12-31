@@ -1,0 +1,12 @@
+
+alert_id,timestamp,alert_name,source_ip,username,host,category,description
+SOC-001,2026-12-30T08:10:00,Multiple Failed Logins,198.51.100.23,admin,SRV-01,Authentication,Multiple failed login attempts against admin
+SOC-002,2026-12-30T08:20:00,Successful Login,192.0.2.10,j.smith,WS-01,Authentication,Normal user login recorded
+SOC-003,2026-12-30T08:25:00,Phishing URL Detected,203.0.113.15,a.patel,WS-02,Phishing,Suspicious URL reported in an email
+SOC-004,2026-12-30T08:30:00,Malware Detection,192.0.2.20,unknown,WS-03,Malware,Endpoint protection detected a suspicious file
+SOC-005,2026-12-30T08:35:00,Unusual Network Connection,198.51.100.44,backup.service,SRV-03,Network,Unexpected outbound connection reported
+SOC-006,2026-12-30T08:40:00,Privileged Account Login,192.0.2.25,admin,SRV-01,Account Activity,Privileged account authenticated
+SOC-007,2026-12-30T08:45:00,Suspicious PowerShell Activity,192.0.2.30,user01,WS-04,Endpoint,Unusual PowerShell execution detected
+SOC-008,2026-12-30T08:50:00,Single Failed Login,192.0.2.40,j.smith,WS-01,Authentication,One failed login attempt recorded
+SOC-009,2026-12-30T08:55:00,Possible Brute Force,203.0.113.50,testuser,SRV-02,Authentication,Repeated authentication failures detected
+SOC-010,2026-12-30T09:00:00,Software Update Activity,192.0.2.60,system,WS-05,System,Expected software update activity reported
